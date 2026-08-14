@@ -1,5 +1,3 @@
-# Marketing-Campaign-Analysis-PowerBI
-
 # Marketing Campaign Analysis Dashboard
 
 ## Project Overview
